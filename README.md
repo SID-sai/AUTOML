@@ -65,7 +65,7 @@ For clustering, a matplotlib window opens showing all 5 models' clusters side by
 ```
 .
 ├── automl.py                  # CLI entry point - routes to the right model file based on task
-├── datapreprocessing.py       # Shared preprocessing pipeline (imputation, encoding, scaling)
+├── datapreprocessing_v2.py       # Shared preprocessing pipeline (imputation, encoding, scaling)
 ├── classification_model.py    # Classification models + hyperparameter search
 ├── model_regression.py        # Regression models + hyperparameter search
 └── clustering_models.py       # Clustering models + hyperparameter search + comparison plot
